@@ -9,10 +9,20 @@ permissions:
 
 jobs:
   check:
-    runs-on: ubuntu-latest
+    name: check (${{ matrix.python-version }})
+    runs-on: ${{ matrix.os }}
     strategy:
+      # One leg failing must not cancel the other.
+      fail-fast: false
       matrix:
-        python-version: ["3.9", "3.13"]
+        include:
+          # 3.9 is the floor README.md and CONTRIBUTING.md promise. setup-python
+          # publishes no 3.9 build for Ubuntu 26.04, which ubuntu-latest now
+          # points to, so this leg stays on 24.04.
+          - python-version: "3.9"
+            os: ubuntu-24.04
+          - python-version: "3.13"
+            os: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
