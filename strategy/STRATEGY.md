@@ -27,7 +27,7 @@ This workspace holds the strategy behind Git for Strategy itself: why it exists 
 
 ## Rules that bite here
 
-- Cruz makes the calls. Agents draft, and record rulings in his words.
+- Cruz makes the calls. Agents draft, and record rulings in Cruz's words.
 - No number goes in a file unless it can be re-derived, or it says *not measured*.
 - An accepted decision is superseded, never edited.
 - A change to `SPEC.md` ships with matching changes to `scripts/gfs.py`, the templates, and the tests.

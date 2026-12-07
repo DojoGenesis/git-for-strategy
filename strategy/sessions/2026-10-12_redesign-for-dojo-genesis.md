@@ -7,7 +7,7 @@
 
 ## Decided
 
-Cruz ruled on six calls, each recorded as the option he selected or the words he typed:
+Cruz ruled on six calls, each recorded as the option they selected or the words they typed:
 
 - [Decision 001](../decisions/001-pipeline-contract.md) — "Pipeline contract"
 - [Decision 002](../decisions/002-claude-code-first.md) — "Claude Code first"
